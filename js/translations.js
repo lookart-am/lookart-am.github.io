@@ -15,7 +15,7 @@ const translations = {
         'nav.contact': 'تواصل معنا',
 
         'hero.title': 'لا نرسم براندات.<br><span class="highlight">نهندسها.</span>',
-        'hero.subtitle': 'نبدأ من الأساس: من زبونك، وبماذا تختلف، وأين سيراك. ثم نبني هوية بصرية لكل خط فيها سبب. أسس الاستوديو أويس الجرود.',
+        'hero.subtitle': 'نبدأ من الأساس: من زبونك، وبماذا تختلف، وأين سيراك. ثم نبني هوية بصرية لكل خط فيها سبب.',
         'hero.whatsapp': 'تواصل عبر واتساب',
         'hero.request': 'اطلب عرض سعر',
 
@@ -177,7 +177,7 @@ const translations = {
         'learn.note': 'Independent educational content by Look Art, not officially affiliated with Anthropic.',
         'nav.contact': 'Contact',
         'hero.title': 'We don\'t draw brands.<br><span class="highlight">We engineer them.</span>',
-        'hero.subtitle': 'We start at the foundation: who your customer is, what sets you apart, and where you will be seen. Then we build an identity with a reason behind every line. Founded by Awees Aljaroud.',
+        'hero.subtitle': 'We start at the foundation: who your customer is, what sets you apart, and where you will be seen. Then we build an identity with a reason behind every line.',
         'hero.whatsapp': 'Contact via WhatsApp',
         'hero.request': 'Request a Quote',
         'stats.projects': 'Projects',
@@ -336,7 +336,7 @@ const translations = {
         'learn.note': 'Look Art\'ın bağımsız eğitim içeriğidir; Anthropic ile resmi bir bağlantısı yoktur.',
         'nav.contact': 'İletişim',
         'hero.title': 'Markaları çizmeyiz.<br><span class="highlight">İnşa ederiz.</span>',
-        'hero.subtitle': 'Temelden başlarız: müşteriniz kim, sizi ne farklı kılıyor, nerede görüleceksiniz. Sonra her çizgisinin bir nedeni olan bir kimlik kurarız. Kurucu: Awees Aljaroud.',
+        'hero.subtitle': 'Temelden başlarız: müşteriniz kim, sizi ne farklı kılıyor, nerede görüleceksiniz. Sonra her çizgisinin bir nedeni olan bir kimlik kurarız.',
         'hero.whatsapp': 'WhatsApp ile İletişime Geçin',
         'hero.request': 'Fiyat Teklifi İsteyin',
         'stats.projects': 'Proje',
