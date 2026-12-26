@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://look-art-a-m.github.io/sitemap.xml
+Sitemap: https://lookart-am.github.io/sitemap.xml

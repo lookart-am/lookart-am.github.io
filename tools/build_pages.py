@@ -3,7 +3,7 @@
 Run from repo root after editing js/main.js or js/translations.js:  python3 tools/build_pages.py"""
 import re, os, html, json, datetime, shutil
 
-SITE = 'https://look-art-a-m.github.io'
+SITE = 'https://lookart-am.github.io'
 WA = '905312866822'
 main = open('js/main.js', encoding='utf-8').read()
 tr = open('js/translations.js', encoding='utf-8').read()
