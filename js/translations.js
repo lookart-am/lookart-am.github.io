@@ -14,8 +14,8 @@ const translations = {
         'learn.note': 'محتوى تعليمي مستقل من Look Art، وغير تابع رسمياً لشركة Anthropic.',
         'nav.contact': 'تواصل معنا',
 
-        'hero.title': 'هويتك ليست مجرد شعار،<br><span class="highlight">بل الانطباع الذي يبقى</span>',
-        'hero.subtitle': 'استوديو تصميم متخصص في الهويات البصرية، أسسه أويس الجرود. نحوّل رؤيتك إلى هوية متكاملة تترك أثراً دائماً',
+        'hero.title': 'لا نرسم براندات.<br><span class="highlight">نهندسها.</span>',
+        'hero.subtitle': 'نبدأ من الأساس: من زبونك، وبماذا تختلف، وأين سيراك. ثم نبني هوية بصرية لكل خط فيها سبب. أسس الاستوديو أويس الجرود.',
         'hero.whatsapp': 'تواصل عبر واتساب',
         'hero.request': 'اطلب عرض سعر',
 
@@ -164,7 +164,7 @@ const translations = {
         'footer.contact': 'التواصل',
         'footer.info': 'معلومات التواصل',
         'footer.location': '📍 إسطنبول، تركيا',
-        'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Design Studio — Your vision. Our art.</bdi>'
+        'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Branding Studio</bdi>'
     },
     en: {
         'nav.about': 'About',
@@ -176,8 +176,8 @@ const translations = {
         'learn.subtitle': 'A short series: one feature per video, under 30 seconds, to work smarter and faster',
         'learn.note': 'Independent educational content by Look Art, not officially affiliated with Anthropic.',
         'nav.contact': 'Contact',
-        'hero.title': 'Your Identity Is Not Just a Logo,<br><span class="highlight">It\'s The Impression That Lasts</span>',
-        'hero.subtitle': 'A design studio specialising in brand identity, founded by Awees Aljaroud. We turn your vision into a complete identity that leaves a lasting impression',
+        'hero.title': 'We don\'t draw brands.<br><span class="highlight">We engineer them.</span>',
+        'hero.subtitle': 'We start at the foundation: who your customer is, what sets you apart, and where you will be seen. Then we build an identity with a reason behind every line. Founded by Awees Aljaroud.',
         'hero.whatsapp': 'Contact via WhatsApp',
         'hero.request': 'Request a Quote',
         'stats.projects': 'Projects',
@@ -323,7 +323,7 @@ const translations = {
         'footer.contact': 'Contact',
         'footer.info': 'Contact Information',
         'footer.location': '📍 Istanbul, Turkey',
-        'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Design Studio — Your vision. Our art.</bdi>'
+        'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Branding Studio</bdi>'
     },
     tr: {
         'nav.about': 'Hakkında',
@@ -335,8 +335,8 @@ const translations = {
         'learn.subtitle': 'Kısa bir seri: her özellik 30 saniyeden kısa bir videoda, daha akıllı ve hızlı çalışmak için',
         'learn.note': 'Look Art\'ın bağımsız eğitim içeriğidir; Anthropic ile resmi bir bağlantısı yoktur.',
         'nav.contact': 'İletişim',
-        'hero.title': 'Kimliğiniz Sadece Bir Logo Değil,<br><span class="highlight">Kalan Bir İzlenimdir</span>',
-        'hero.subtitle': 'Awees Aljaroud tarafından kurulan, marka kimliğinde uzmanlaşmış bir tasarım stüdyosu. Vizyonunuzu kalıcı iz bırakan bütünlüklü bir kimliğe dönüştürüyoruz',
+        'hero.title': 'Markaları çizmeyiz.<br><span class="highlight">İnşa ederiz.</span>',
+        'hero.subtitle': 'Temelden başlarız: müşteriniz kim, sizi ne farklı kılıyor, nerede görüleceksiniz. Sonra her çizgisinin bir nedeni olan bir kimlik kurarız. Kurucu: Awees Aljaroud.',
         'hero.whatsapp': 'WhatsApp ile İletişime Geçin',
         'hero.request': 'Fiyat Teklifi İsteyin',
         'stats.projects': 'Proje',
@@ -482,7 +482,7 @@ const translations = {
         'footer.contact': 'İletişim',
         'footer.info': 'İletişim Bilgileri',
         'footer.location': '📍 İstanbul, Türkiye',
-        'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Design Studio — Your vision. Our art.</bdi>'
+        'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Branding Studio</bdi>'
     }
 };
 

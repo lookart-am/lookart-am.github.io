@@ -36,7 +36,7 @@ def page(p, others):
     slug = p['slug']; base = f'../../assets/portfolio/{slug}/'
     d_ar = ar.get(p['name'], ''); d_en = en.get(p['name'], ''); d_tr = trk.get(p['name'], '')
     cat_ar = ' · '.join(CAT[c][0] for c in p['cats'] if c in CAT); cat_en = ' · '.join(CAT[c][1] for c in p['cats'] if c in CAT)
-    title = f"{p['name']} — {cat_ar} | Look Art Design Studio"
+    title = f"{p['name']} — {cat_ar} | Look Art Branding Studio"
     desc = (d_ar or cat_ar) + (f' — {d_en}' if d_en else '') + ' | استوديو Look Art للتصميم، إسطنبول.'
     url = f'{SITE}/work/{slug}/'; img = f'{SITE}/assets/portfolio/{slug}/cover.jpg'
     if p['video']:
@@ -47,7 +47,7 @@ def page(p, others):
     more = ''.join(f'<a class="w-more" href="../{o["slug"]}/"><img src="../../assets/portfolio/{o["slug"]}/cover.jpg" alt="{E(o["name"])}" loading="lazy"><span>{E(o["name"])}</span></a>' for o in others)
     ld = {"@context": "https://schema.org", "@type": "CreativeWork", "name": p['name'], "description": d_ar or cat_ar,
           "image": img, "url": url, "genre": cat_en, "inLanguage": ["ar", "en", "tr"],
-          "creator": {"@type": "Organization", "name": "Look Art Design Studio", "url": SITE + '/'}}
+          "creator": {"@type": "Organization", "name": "Look Art Branding Studio", "url": SITE + '/'}}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Look Art", "item": SITE + '/'},
         {"@type": "ListItem", "position": 2, "name": "أعمالنا", "item": SITE + '/work/'},
@@ -62,25 +62,25 @@ def page(p, others):
 <meta property="og:type" content="article"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>
 <style>
-:root{{--bg:#07030F;--surface:#160a28;--line:#2a1b45;--vio:#7B4FFB;--light:#B77CEB;--muted:#B8A9CF}}
-*{{box-sizing:border-box;margin:0;padding:0}} body{{background:var(--bg);color:#fff;font-family:Cairo,system-ui,sans-serif;line-height:1.7}}
+:root{{--bg:#081A25;--surface:#0E2A39;--line:#1E4353;--vio:#59BABE;--light:#9ADDE0;--muted:#A9C0C8}}
+*{{box-sizing:border-box;margin:0;padding:0}} body{{background:var(--bg);color:#fff;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.7}}
 a{{color:inherit}} .w{{max-width:1100px;margin:0 auto;padding:0 20px}}
-header{{position:sticky;top:0;z-index:5;background:rgba(7,3,15,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}}
+header{{position:sticky;top:0;z-index:5;background:rgba(8,26,37,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}}
 header .w{{display:flex;justify-content:space-between;align-items:center;height:70px}} header img{{height:40px}}
 .back{{text-decoration:none;color:var(--muted);font-weight:600}} .back:hover{{color:#fff}}
 .hero{{padding:56px 0 28px}} .crumb{{font-size:.85rem;color:var(--muted)}} .crumb a{{text-decoration:none}}
 h1{{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;line-height:1.25;margin:10px 0 8px}}
-.tags{{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}} .tags span{{font-size:.8rem;padding:4px 12px;border-radius:999px;background:rgba(183,124,235,.14);border:1px solid rgba(183,124,235,.3);color:#E3D4FF}}
-.lead{{font-size:1.15rem;color:#E9E2F5;max-width:760px}} .en{{direction:ltr;text-align:left;color:var(--muted);font-size:.95rem;margin-top:6px;max-width:760px;margin-inline-start:auto}}
+.tags{{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}} .tags span{{font-size:.8rem;padding:4px 12px;border-radius:999px;background:rgba(120,204,208,.14);border:1px solid rgba(120,204,208,.3);color:#CDEFF0}}
+.lead{{font-size:1.15rem;color:#E4EEEE;max-width:760px}} .en{{direction:ltr;text-align:left;color:var(--muted);font-size:.95rem;margin-top:6px;max-width:760px;margin-inline-start:auto}}
 .gal{{display:grid;gap:18px;padding:18px 0 40px}} .gal img,.gal video{{width:100%;height:auto;border-radius:14px;display:block;background:var(--surface)}}
 .gal video{{max-width:420px;margin:0 auto}}
-.cta{{text-align:center;padding:40px 20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(123,79,251,.16),var(--surface));margin-bottom:50px}}
+.cta{{text-align:center;padding:40px 20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(89,186,190,.16),var(--surface));margin-bottom:50px}}
 .cta h2{{font-size:1.6rem;margin-bottom:6px}} .cta p{{color:var(--muted);margin-bottom:18px}}
-.btn{{display:inline-block;padding:13px 28px;border-radius:999px;background:linear-gradient(135deg,#7B4FFB,#9D4EDD);color:#fff;text-decoration:none;font-weight:700;margin:4px}}
+.btn{{display:inline-block;padding:13px 28px;border-radius:6px;background:#78CCD0;color:#081A25;text-decoration:none;font-weight:700;margin:4px}}
 .btn.alt{{background:transparent;border:1px solid var(--light)}}
 .more h2{{font-size:1.3rem;margin-bottom:14px}} .more-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;padding-bottom:60px}}
 .w-more{{text-decoration:none;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);transition:border-color .3s,transform .4s}}
@@ -89,7 +89,7 @@ footer{{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-
 </style>
 </head>
 <body>
-<header><div class="w"><a href="../../"><img src="../../logo-horizontal.svg" alt="Look Art Design Studio"></a><a class="back" href="../">→ كل الأعمال</a></div></header>
+<header><div class="w"><a href="../../"><img src="../../logo-horizontal.svg" alt="Look Art Branding Studio"></a><a class="back" href="../">→ كل الأعمال</a></div></header>
 <main class="w">
 <section class="hero">
 <p class="crumb"><a href="../../">Look Art</a> / <a href="../">أعمالنا</a> / {E(p['name'])}</p>
@@ -110,7 +110,7 @@ footer{{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-
 </section>
 <section class="more"><h2>أعمال أخرى</h2><div class="more-grid">{more}</div></section>
 </main>
-<footer>© {datetime.date.today().year} Look Art Design Studio — إسطنبول · <a href="../../">الصفحة الرئيسية</a></footer>
+<footer>© {datetime.date.today().year} Look Art Branding Studio — إسطنبول · <a href="../../">الصفحة الرئيسية</a></footer>
 </body>
 </html>
 '''
@@ -128,32 +128,32 @@ for c in ['identity', 'print', 'logo', 'social', 'motion']:
     if not items: continue
     cards = ''.join(f'<a class="w-more" href="{p["slug"]}/"><img src="../assets/portfolio/{p["slug"]}/cover.jpg" alt="{E(p["name"])} — {E(CAT[c][0])}" loading="lazy"><span>{E(p["name"])}</span><small>{E(ar.get(p["name"], ""))}</small></a>' for p in items)
     groups += f'<section class="more"><h2>{E(CAT[c][0])} <span lang="en">· {E(CAT[c][1])}</span></h2><div class="more-grid">{cards}</div></section>'
-hub_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "أعمال Look Art Design Studio", "url": SITE + '/work/',
+hub_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "أعمال Look Art Branding Studio", "url": SITE + '/work/',
           "hasPart": [{"@type": "CreativeWork", "name": p['name'], "url": f"{SITE}/work/{p['slug']}/"} for p in P]}
 hub = f'''<!doctype html>
 <html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أعمالنا — هويات بصرية، شعارات، تغليف وسوشال ميديا | Look Art Design Studio إسطنبول</title>
+<title>أعمالنا — هويات بصرية، شعارات، تغليف وسوشال ميديا | Look Art Branding Studio إسطنبول</title>
 <meta name="description" content="معرض أعمال استوديو Look Art في إسطنبول: {len(P)} مشروع هوية بصرية وتصميم شعار وتغليف ومطبوعات وسوشال ميديا وموشن جرافيك لمطاعم وكافيهات ومكاتب محاماة وعيادات وشركات. Brand identity, logo & packaging design studio in Istanbul — Kurumsal kimlik ve logo tasarımı.">
 <link rel="canonical" href="{SITE}/work/">
-<meta property="og:type" content="website"><meta property="og:title" content="أعمال Look Art Design Studio"><meta property="og:url" content="{SITE}/work/"><meta property="og:image" content="{SITE}/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="أعمال Look Art Branding Studio"><meta property="og:url" content="{SITE}/work/"><meta property="og:image" content="{SITE}/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(hub_ld, ensure_ascii=False)}</script>
 <style>{HUB_CSS} .w-more small{{display:block;padding:0 14px 12px;color:var(--muted);font-size:.8rem;line-height:1.5}} .more h2 span{{color:var(--muted);font-weight:600;font-size:.9rem}} .more{{margin-top:30px}}</style>
 </head><body>
-<header><div class="w"><a href="../"><img src="../logo-horizontal.svg" alt="Look Art Design Studio"></a><a class="back" href="../">→ الصفحة الرئيسية</a></div></header>
+<header><div class="w"><a href="../"><img src="../logo-horizontal.svg" alt="Look Art Branding Studio"></a><a class="back" href="../">→ الصفحة الرئيسية</a></div></header>
 <main class="w">
 <section class="hero"><p class="crumb"><a href="../">Look Art</a> / أعمالنا</p>
 <h1>أعمال Look Art</h1>
 <p class="lead">{len(P)} مشروع بين هويات بصرية متكاملة، شعارات، تغليف ومطبوعات، تصاميم سوشال ميديا وموشن جرافيك، لعلامات في تركيا والسعودية والخليج وسوريا.</p>
-<p class="en" lang="en">Brand identity, logo, packaging, social media and motion design projects by Look Art Design Studio, Istanbul.</p>
-<p class="en" lang="tr">İstanbul merkezli Look Art Design Studio: kurumsal kimlik, logo, ambalaj, sosyal medya ve motion grafik tasarım projeleri.</p>
+<p class="en" lang="en">Brand identity, logo, packaging, social media and motion design projects by Look Art Branding Studio, Istanbul.</p>
+<p class="en" lang="tr">İstanbul merkezli Look Art Branding Studio: kurumsal kimlik, logo, ambalaj, sosyal medya ve motion grafik tasarım projeleri.</p>
 </section>
 {groups}
 <section class="cta"><h2>جاهز نبلش مشروعك؟</h2><p>احكيلنا عن علامتك ومنرجعلك بخطة واضحة.</p><a class="btn" href="https://wa.me/{WA}" target="_blank" rel="noopener">تواصل عبر واتساب</a><a class="btn alt" href="../#contact">اطلب عرض سعر</a></section>
 </main>
-<footer>© {datetime.date.today().year} Look Art Design Studio — إسطنبول · <a href="../">الصفحة الرئيسية</a></footer>
+<footer>© {datetime.date.today().year} Look Art Branding Studio — إسطنبول · <a href="../">الصفحة الرئيسية</a></footer>
 </body></html>
 '''
 open('work/index.html', 'w', encoding='utf-8').write(hub)

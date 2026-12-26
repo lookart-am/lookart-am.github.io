@@ -337,7 +337,7 @@ function showNotification(message, type = 'info') {
         notification.style.background = '#FF6B6B';
         notification.style.color = 'white';
     } else {
-        notification.style.background = '#9D4EDD';
+        notification.style.background = '#78CCD0';
         notification.style.color = 'white';
     }
 
