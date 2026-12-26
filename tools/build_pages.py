@@ -61,13 +61,12 @@ def page(p, others):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><link rel="stylesheet" href="../../css/fonts.css">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>
 <style>
 :root{{--bg:#081A25;--surface:#0E2A39;--line:#1E4353;--vio:#59BABE;--light:#9ADDE0;--muted:#A9C0C8}}
-*{{box-sizing:border-box;margin:0;padding:0}} body{{background:var(--bg);color:#fff;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.7}}
+*{{box-sizing:border-box;margin:0;padding:0}} body{{background:var(--bg);color:#fff;font-family:Alexandria,system-ui,sans-serif;line-height:1.7}}
 a{{color:inherit}} .w{{max-width:1100px;margin:0 auto;padding:0 20px}}
 header{{position:sticky;top:0;z-index:5;background:rgba(8,26,37,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}}
 header .w{{display:flex;justify-content:space-between;align-items:center;height:70px}} header img{{height:40px}}
@@ -137,8 +136,7 @@ hub = f'''<!doctype html>
 <meta name="description" content="معرض أعمال استوديو Look Art في إسطنبول: {len(P)} مشروع هوية بصرية وتصميم شعار وتغليف ومطبوعات وسوشال ميديا وموشن جرافيك لمطاعم وكافيهات ومكاتب محاماة وعيادات وشركات. Brand identity, logo & packaging design studio in Istanbul — Kurumsal kimlik ve logo tasarımı.">
 <link rel="canonical" href="{SITE}/work/">
 <meta property="og:type" content="website"><meta property="og:title" content="أعمال Look Art Branding Studio"><meta property="og:url" content="{SITE}/work/"><meta property="og:image" content="{SITE}/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="stylesheet" href="../css/fonts.css">
 <script type="application/ld+json">{json.dumps(hub_ld, ensure_ascii=False)}</script>
 <style>{HUB_CSS} .w-more small{{display:block;padding:0 14px 12px;color:var(--muted);font-size:.8rem;line-height:1.5}} .more h2 span{{color:var(--muted);font-weight:600;font-size:.9rem}} .more{{margin-top:30px}}</style>
 </head><body>
