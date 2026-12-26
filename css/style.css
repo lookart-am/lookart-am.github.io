@@ -1,5 +1,5 @@
 :root {
-    --primary-color: #78CCD0;   /* brand purple */
+    --primary-color: #78CCD0;   /* brand turquoise */
     --primary-light: #9ADDE0;   /* accents / small text on dark (6.9:1 on page bg) */
     --primary-dark: #0F4A55;
     --brand-fill: #59BABE;
@@ -1125,7 +1125,7 @@ select:focus {
     }
 }
 
-/* ===== Unified Dark Purple Theme ===== */
+/* ===== Unified Dark Theme ===== */
 :root {
     --text-dark: #F6F4E8;
     --bg-light: #0B2230;
@@ -1290,7 +1290,7 @@ html[dir="rtl"] .info-icon { margin: 0 0 14px 0; }
     .proof-logos.is-marquee .proof-track [aria-hidden="true"] { display: none; }
 }
 
-/* Text gradients stay on the LIGHT end of the brand purple (readable on the dark background) */
+/* Text gradients stay on the LIGHT end of the brand turquoise (readable on the dark background) */
 .highlight, .logo-text { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 
 /* language switcher scrolls away with the page instead of covering section titles */

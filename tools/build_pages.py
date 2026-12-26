@@ -80,7 +80,7 @@ h1{{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;line-height:1.25;margin:10p
 .cta{{text-align:center;padding:40px 20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(89,186,190,.16),var(--surface));margin-bottom:50px}}
 .cta h2{{font-size:1.6rem;margin-bottom:6px}} .cta p{{color:var(--muted);margin-bottom:18px}}
 .btn{{display:inline-block;padding:13px 28px;border-radius:6px;background:#78CCD0;color:#081A25;text-decoration:none;font-weight:700;margin:4px}}
-.btn.alt{{background:transparent;border:1px solid var(--light)}}
+.btn.alt{{background:transparent;color:var(--light);border:1px solid var(--light)}}
 .more h2{{font-size:1.3rem;margin-bottom:14px}} .more-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;padding-bottom:60px}}
 .w-more{{text-decoration:none;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);transition:border-color .3s,transform .4s}}
 .w-more:hover{{border-color:var(--light);transform:translateY(-4px)}} .w-more img{{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}} .w-more span{{display:block;padding:10px 14px;font-weight:700}}

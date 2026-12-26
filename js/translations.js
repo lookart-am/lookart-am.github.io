@@ -86,14 +86,14 @@ const translations = {
         'portfolio.projects.Space': 'تصميم ستيكرات مستوحاة من التراث السعودي لمقهى Space',
         'portfolio.projects.مدرسة أتاكوي': 'تصاميم سوشال ميديا لمدرسة أتاكوي لتعليم القيادة في إسطنبول',
         'portfolio.projects.نادي القصور': 'تصميم إعلان افتتاح نادي القصور الرياضي',
-        'portfolio.projects.Look Art — سوشال': 'تصاميم سوشال ميديا لحسابات استوديو Look Art',
+        'portfolio.projects.Look Art — سوشال': 'تصاميم حملة إطلاق هوية Look Art الجديدة',
         'portfolio.projects.Miray Jalkama': 'هوية بصرية ومحتوى سوشال ميديا لمركز ميراي جلقمة للدعم النفسي للأطفال في إسطنبول',
         'portfolio.projects.دار الأرقم': 'تصميم شعار دار الأرقم بن أبي الأرقم الشرعية — منبج، تأسست 1977',
         'portfolio.projects.Zanussi Merkezi': 'تصاميم سوشال ميديا لمركز زانوسي لصيانة المكيفات في إسطنبول',
         'portfolio.projects.د. زياد مصفرة': 'تصميم إعلان مواعيد عيادات الدكتور زياد مصفرة — جراحة عصبية',
         'portfolio.projects.ثقة': 'تصميم شعار لشركة ثقة للسياحة والسفر',
         'portfolio.projects.Firas A.M. Agha': 'ملف تعريفي مطبوع لمهندس معماري',
-        'portfolio.projects.Look Art Motion': 'فيديو موشن جرافيك تعريفي لخدمات استوديو Look Art',
+        'portfolio.projects.Look Art Motion': 'فيديو إطلاق الهوية الجديدة لاستوديو Look Art',
 
         'services.title': 'الخدمات <span class="highlight">المقدمة</span>',
         'services.subtitle': 'مجموعة شاملة من خدمات التصميم الاحترافية',
@@ -163,7 +163,7 @@ const translations = {
         'footer.services': 'الخدمات',
         'footer.contact': 'التواصل',
         'footer.info': 'معلومات التواصل',
-        'footer.location': '📍 إسطنبول، تركيا',
+        'footer.location': 'إسطنبول، تركيا',
         'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Branding Studio</bdi>'
     },
     en: {
@@ -236,7 +236,7 @@ const translations = {
             'Bomb Pizza': 'Brand identity for a pizza restaurant',
             'Quantrex': 'Concept brand identity for a technology company',
             'Viola': 'Logo design for Viola restaurant',
-            'Look Art Motion': 'Motion graphics promo for the Look Art studio services',
+            'Look Art Motion': 'Launch film for the new Look Art identity',
             'Lay Cafe': 'Cup designs for Lay Cafe, including a special edition with King Faisal University',
             'رملة': 'Winter cup design for the #Winter_Ramlah campaign',
             'رشفة': 'Cup design for Rashfa coffee',
@@ -248,7 +248,7 @@ const translations = {
             'Space': 'Saudi-heritage sticker set for Space café',
             'مدرسة أتاكوي': 'Social media designs for Ataköy driving school in Istanbul',
             'نادي القصور': 'Opening announcement design for Al-Qusour gym',
-            'Look Art — سوشال': 'Social media designs for the Look Art studio accounts',
+            'Look Art — سوشال': 'Social media designs for the new Look Art identity launch',
             'Miray Jalkama': 'Brand identity and social media for Miray Jalkama, a child psychological support centre in Istanbul',
             'دار الأرقم': 'Logo design for Dar Al-Arqam Islamic school — Manbij, est. 1977',
             'Zanussi Merkezi': 'Social media designs for Zanussi Merkezi air-conditioning service in Istanbul',
@@ -322,7 +322,7 @@ const translations = {
         'footer.services': 'Services',
         'footer.contact': 'Contact',
         'footer.info': 'Contact Information',
-        'footer.location': '📍 Istanbul, Turkey',
+        'footer.location': 'Istanbul, Turkey',
         'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Branding Studio</bdi>'
     },
     tr: {
@@ -395,7 +395,7 @@ const translations = {
             'Bomb Pizza': 'Bir pizza restoranı için marka kimliği',
             'Quantrex': 'Bir teknoloji şirketi için konsept marka kimliği',
             'Viola': 'Viola restoranı için logo tasarımı',
-            'Look Art Motion': 'Look Art stüdyo hizmetleri için hareketli grafik tanıtım videosu',
+            'Look Art Motion': 'Yeni Look Art kimliğinin lansman filmi',
             'Lay Cafe': 'Lay Cafe için bardak tasarımları, King Faisal Üniversitesi özel sürümü dahil',
             'رملة': '#Winter_Ramlah kampanyası için kış bardağı tasarımı',
             'رشفة': 'Rashfa kahve için bardak tasarımı',
@@ -407,7 +407,7 @@ const translations = {
             'Space': 'Space kafe için Suudi mirasından ilham alan etiket seti',
             'مدرسة أتاكوي': 'İstanbul\'daki Ataköy Sürücü Kursu için sosyal medya tasarımları',
             'نادي القصور': 'Al-Qusour spor salonu açılış duyurusu tasarımı',
-            'Look Art — سوشال': 'Look Art stüdyo hesapları için sosyal medya tasarımları',
+            'Look Art — سوشال': 'Yeni Look Art kimliğinin lansmanı için sosyal medya tasarımları',
             'Miray Jalkama': 'İstanbul\'daki çocuk psikolojik destek merkezi Miray Jalkama için marka kimliği ve sosyal medya',
             'دار الأرقم': 'Dar Al-Arqam şer\'i okulu için logo tasarımı — Menbiç, 1977',
             'Zanussi Merkezi': 'İstanbul\'daki Zanussi Merkezi klima servisi için sosyal medya tasarımları',
@@ -481,7 +481,7 @@ const translations = {
         'footer.services': 'Hizmetler',
         'footer.contact': 'İletişim',
         'footer.info': 'İletişim Bilgileri',
-        'footer.location': '📍 İstanbul, Türkiye',
+        'footer.location': 'İstanbul, Türkiye',
         'footer.copyright': '<bdi dir="ltr">&copy; 2026 Look Art Branding Studio</bdi>'
     }
 };
