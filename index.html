@@ -58,6 +58,11 @@
     </nav>
 
     <!-- Hero Section -->
+    <script>
+    (function(d){ if (matchMedia('(prefers-reduced-motion: reduce)').matches || !window.WebGLRenderingContext) return;
+        d.classList.add('eye-on'); setTimeout(function(){ if (!d.classList.contains('eye-live')) d.classList.remove('eye-on'); }, 9000);
+    })(document.documentElement);
+    </script>
     <section class="hero" id="hero">
                 <div class="hero-content">
             <div class="hero-text">
@@ -69,7 +74,7 @@
                 </div>
             </div>
         </div>
-        <div class="hero-visual" aria-hidden="true"><img src="assets/hero.jpg" alt="" width="1080" height="1130" fetchpriority="high"></div>
+        <div class="hero-visual" aria-hidden="true"><img src="assets/hero-eye.webp" alt="" width="900" height="900" loading="lazy"></div>
         <div class="hero-stats">
             <div class="stat">
                 <span class="stat-number">150+</span>
@@ -401,5 +406,6 @@
     <script src="js/social-proof.js"></script>
     <script src="js/learn.js"></script>
     <script src="js/motion.js"></script>
+    <script src="js/hero3d.js" defer></script>
 </body>
 </html>
